@@ -1,4 +1,4 @@
-# Design d’applications mobiles — Le service en salle
+# Design d’applications mobiles — Table Flow
 
 ## 1. Le contexte et la problématique
 
